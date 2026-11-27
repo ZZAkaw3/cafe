@@ -1,107 +1,1039 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Мануфактура Кофе · холодный кофе и матча в Москве</title><meta name="description" content="Холодный кофе, матча и авторские напитки. Бронь столика в WhatsApp.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0D0C0A">
+<title>Мануфактура Кофе · холодный кофе и матча</title>
+<meta name="description" content="Демонстрационный сайт спешелти-кофейни Мануфактура Кофе: медленные утра, холодный кофе, церемониальная матча и бронирование столика.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--serif:"Playfair Display","Bodoni Moda",Georgia,"Times New Roman",serif;--sans:"Jost","Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--bg:#0F0A08;--card:#1A1310;--tx:#EDE3D6;--mut:#C2B5A6;--line:rgba(255,255,255,.14);--ac:#E4B27A}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:400 18px/1.6 var(--sans);overflow-x:hidden}
-a{color:inherit}button,input,select{font:inherit}:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
-h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;line-height:1.1}
-.stage{position:relative;height:min(100vh,860px);min-height:640px;overflow:hidden;--ac:#E4B27A;isolation:isolate}
-.bgl{position:absolute;inset:0;z-index:-3;opacity:0;transition:opacity 1s ease}.bgl.on{opacity:1}
-.bigw{position:absolute;inset:0;z-index:-2;display:grid;align-items:center;pointer-events:none}.bigw span{grid-area:1/1;font:500 clamp(110px,19vw,300px)/1 var(--serif);white-space:nowrap;color:#fff;opacity:0;transform:translateX(7%);transition:opacity 1s,transform 1.4s cubic-bezier(.2,.7,.2,1);margin-left:-3%}.bigw span.on{opacity:.075;transform:none}
-.fl{position:absolute;inset:0;z-index:-1;pointer-events:none}.fg{position:absolute;inset:0;opacity:0;transition:opacity .9s}.fg.on{opacity:1}.fi{position:absolute;animation:fy 7s ease-in-out infinite alternate}.fi svg{width:100%;height:100%;display:block;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
-@keyframes fy{from{transform:translateY(-12px) rotate(var(--r))}to{transform:translateY(14px) rotate(calc(var(--r) + 14deg))}}
-.hd{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:30px;padding:28px clamp(20px,5vw,70px)}
-.logo{margin-right:auto;text-decoration:none;font:500 32px var(--serif);letter-spacing:.01em}.logo small{display:block;font:500 11px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--ac);margin-top:-2px;transition:color .6s}
-.hd nav{display:flex;gap:clamp(18px,3vw,40px)}.hd nav a{text-decoration:none;font:400 15px var(--sans);letter-spacing:.08em;color:var(--mut)}.hd nav a:first-child{color:#fff;font-weight:500}.hd nav a:hover{color:#fff}
-.cups{position:absolute;left:47%;bottom:-70px;height:88%;aspect-ratio:300/560;transform:translateX(-50%);z-index:1}.cupe{position:absolute;inset:0;opacity:0;transform:translateY(70px) scale(.94);transition:opacity .8s,transform 1s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 40px 50px rgba(0,0,0,.55))}.cupe.on{opacity:1;transform:none}.cupe svg,.cupe img{width:100%;height:100%;display:block;object-fit:contain}
-.stack{display:grid}.stack>*{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .6s,transform .7s,visibility 0s .6s}.stack>.on{opacity:1;visibility:visible;transform:none;transition:opacity .8s .25s,transform .9s .25s,visibility 0s}
-.lt{position:absolute;left:clamp(20px,6vw,90px);top:50%;margin-top:-110px;width:min(29%,410px);z-index:3}.lt h1{font-size:clamp(34px,3.9vw,56px);margin-bottom:16px}.lt p{margin:0 0 22px;color:var(--mut);font-size:17px;max-width:24em}
-.ord{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--ac);color:#fff;text-decoration:none;border-radius:999px;padding:13px 30px;font:500 15px var(--sans);letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.04);transition:background .25s,color .25s,border-color .6s}.ord:hover{background:var(--ac);color:#140c08}.ord b{font-weight:500;opacity:.85;border-left:1px solid var(--line);padding-left:12px}
-.rt{position:absolute;right:clamp(20px,6vw,90px);top:50%;margin-top:-120px;width:min(27%,400px);z-index:3}.rt h2{font:italic 400 clamp(26px,2.7vw,38px)/1.2 var(--serif);margin-bottom:14px}.rt p{margin:0 0 24px;color:var(--mut);font-size:17px}
-.ths{display:flex;gap:12px}.th{position:relative;flex:1;max-width:92px;aspect-ratio:1;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.03);overflow:hidden;cursor:pointer;padding:0;transition:border-color .4s,background .4s,transform .3s,box-shadow .5s}.th:hover{transform:translateY(-3px)}.th.on{border-color:var(--ac);background:rgba(255,255,255,.07);box-shadow:0 0 0 1px var(--ac),0 14px 30px -12px var(--ac)}.th svg{position:absolute;left:50%;top:8px;height:150%;transform:translateX(-50%)}
-.soc{position:absolute;right:clamp(20px,6vw,90px);bottom:26px;z-index:3;display:flex;gap:22px;font:400 14px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.dots{display:none}
-section.s{padding:clamp(60px,8vw,110px) 0}.w{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}
-.eyebrow{font:500 13px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--ac)}.sh{font-size:clamp(32px,4.4vw,56px);margin:10px 0 36px}.sh em{font-style:italic;color:var(--ac);font-weight:400}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}.tabs button{border:1px solid var(--line);background:none;color:var(--tx);border-radius:999px;padding:10px 22px;cursor:pointer;font:500 15px var(--sans);letter-spacing:.06em;transition:.25s}.tabs button.on{background:var(--ac);color:#140c08;border-color:var(--ac)}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:6px 56px}.mi{padding:18px 0;border-bottom:1px solid var(--line)}.mi .r{display:flex;gap:12px;align-items:baseline}.mi h3{font:500 21px/1.25 var(--serif)}.mi .r i{flex:1;border-bottom:1px dotted rgba(255,255,255,.3);transform:translateY(-4px)}.mi .p{font:500 19px var(--sans);color:var(--ac);white-space:nowrap}.mi p{margin:6px 0 0;color:var(--mut);font-size:16px}.mi small{color:var(--mut);font-size:15px}
-.ab{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}.ab p{color:var(--mut);font-size:19px;margin:0 0 16px}.pk{display:grid;gap:14px}.pk div{border:1px solid var(--line);border-radius:18px;padding:20px 24px;background:var(--card)}.pk b{display:block;font:500 22px var(--serif);margin-bottom:2px}.pk span{color:var(--mut);font-size:16px}
-.fm{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,56px);align-items:center}.fm form{display:grid;gap:12px}
-input,select{width:100%;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:#0F0A08;color:#fff;color-scheme:dark}input::placeholder{color:#A89A8B}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.btn{border:0;cursor:pointer;background:var(--ac);color:#140c08;border-radius:999px;padding:15px 30px;font:600 15px var(--sans);letter-spacing:.1em;text-transform:uppercase}.btn:hover{filter:brightness(1.08)}.er{min-height:22px;color:#FF9C8A;font-size:16px}
-footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mut);font-size:16px}footer .w{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}footer b{display:block;color:#fff;font:500 22px var(--serif);margin-bottom:6px}footer small{display:block;text-align:center;margin-top:28px;font-size:14px;color:#8E8174}
-#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#fff;color:#111;padding:12px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:60;font-size:16px;white-space:nowrap}#toast.on{opacity:1;transform:translate(-50%,0)}
-.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
-@media(max-width:960px){.stage{height:auto;min-height:0;padding-bottom:40px}.hd nav{display:none}.cups{position:relative;left:auto;bottom:auto;transform:none;height:min(60vw,340px);margin:96px auto -10px;z-index:1}.lt,.rt{position:relative;left:auto;right:auto;top:auto;margin:0;width:auto;padding:0 clamp(20px,6vw,60px)}.lt{margin-top:18px}.rt{margin-top:28px}.lt p,.rt p{max-width:none}.soc{position:relative;right:auto;bottom:auto;margin:26px clamp(20px,6vw,60px) 0}.bigw span{font-size:34vw}.menu,.ab,.fm,footer .w{grid-template-columns:1fr}.stack>*{grid-area:auto}.stack{display:block}.stack>*:not(.on){display:none}}
-@media(max-width:520px){.two{grid-template-columns:1fr}.th{max-width:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fi{animation:none}*{transition-duration:.01s!important}.js .rv{opacity:1;transform:none}}
-</style></head><body><script>try{parent.postMessage('demo-ready','*')}catch(e){}</script>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="gBean" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8A5A38"/><stop offset="1" stop-color="#2B150C"/></radialGradient><linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9BCB72"/><stop offset="1" stop-color="#2D6A34"/></linearGradient><linearGradient id="gChoc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7A4731"/><stop offset="1" stop-color="#2A130C"/></linearGradient></defs></svg>
-<section class="stage" id="st"><div id="bgs"></div><div class="bigw" id="bw" aria-hidden="true"></div><div class="fl" id="fl" aria-hidden="true"></div>
-<div class="hd"><a class="logo" href="#">Мануфактура<small>кофе</small></a><nav><a href="#">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#book">Бронь</a></nav></div>
-<div class="cups" id="cups"></div>
-<div class="lt stack" id="lt"></div>
-<div class="rt"><h2>Медленный кофе,<br>холодная подача</h2><p>Небольшие партии, чистый лёд и честные ингредиенты. Всё готовим при вас.</p><div class="ths" id="ths" role="group" aria-label="Выбор напитка"></div></div>
-<div class="soc"><span>Telegram</span><span>VK</span></div></section>
-<main>
-<section class="s" id="menu"><div class="w"><span class="eyebrow">Меню</span><h2 class="sh">Что мы <em>готовим</em></h2><div class="tabs" id="tabs"></div><div class="menu" id="menu-l"></div></div></section>
-<section class="s" id="about" style="background:#130D0B"><div class="w ab"><div><span class="eyebrow">О нас</span><h2 class="sh">Кофейня для <em>медленных</em> утр</h2><p>Мы выбираем зерно у небольших обжарщиков, делаем холодные напитки на чистом льду и не торопим гостей.</p><p>Приходите работать с ноутбуком, встречаться с друзьями или просто выпить чашку кофе в тишине.</p></div><div class="pk"><div><b>Быстрый Wi-Fi</b><span>И розетки у каждого стола</span></div><div><b>Pet-friendly</b><span>Гости с собаками всегда рады</span></div><div><b>Открыто до 22:00</b><span>Ежедневно, без выходных</span></div></div></div></section>
-<section class="s" id="book"><div class="w"><div class="fm"><div><span class="eyebrow">Бронь</span><h2 class="sh" style="margin-bottom:14px">Забронируйте <em>столик</em></h2><p style="margin:0;color:var(--mut)">Укажите дату, время и количество гостей. Подтвердим бронь в WhatsApp в течение часа.</p></div><form id="fo" novalidate><div class="two"><input name="n" placeholder="Ваше имя" autocomplete="name"><input name="p" placeholder="Телефон или Telegram" autocomplete="tel"></div><div class="two"><input name="d" type="date" aria-label="Дата"><select name="t" aria-label="Время"></select></div><select name="g" aria-label="Гостей"></select><div class="er" id="er" role="alert"></div><button class="btn" type="submit">Забронировать</button></form></div></div></section>
+:root{
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --bg:#0D0C0A;
+  --bg-alt:#13110E;
+  --card:#161412;
+  --tx:#F2ECE4;
+  --mut:#A79E94;
+  --line:rgba(255,255,255,.09);
+  --line-strong:rgba(255,255,255,.18);
+  --ac:#C8A27A;
+  --ac-hover:#DFC19E;
+  --ac-m:#96B484;
+  --matcha-bg:#131B14;
+  --matcha-border:rgba(150,180,132,.36);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --safe-top:env(safe-area-inset-top,0px);
+  --safe-bottom:env(safe-area-inset-bottom,0px);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:calc(var(--safe-top) + 80px);
+  -webkit-text-size-adjust:100%;
+  overflow-x:clip;
+}
+body{
+  background:var(--bg);
+  color:var(--tx);
+  font:400 16.5px/1.6 var(--sans);
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:var(--safe-bottom);
+}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15}
+
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4.5vw,44px)}
+
+/* ===== Header & Mobile Navigation ===== */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:40;
+  padding-top:var(--safe-top);
+  background:rgba(13,12,10,.86);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.hd{
+  height:74px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.logo{
+  font:500 26px/1 var(--serif);
+  letter-spacing:.01em;
+  white-space:nowrap;
+}
+.logo small{
+  display:block;
+  font:500 10px/1 var(--sans);
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:var(--ac);
+  margin-top:4px;
+}
+.nav-desktop{
+  display:flex;
+  align-items:center;
+  gap:clamp(20px,3vw,40px);
+}
+.nav-desktop a{
+  position:relative;
+  font-size:13px;
+  font-weight:400;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--mut);
+  padding:6px 0;
+  transition:color .25s ease;
+}
+.nav-desktop a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:1px;
+  background:var(--ac);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .3s var(--ease);
+}
+.nav-desktop a:hover{color:var(--tx)}
+.nav-desktop a:hover::after{transform:scaleX(1)}
+
+.hd-actions{display:flex;align-items:center;gap:10px}
+.btn-sm{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 20px;
+  border-radius:999px;
+  border:1px solid var(--line-strong);
+  font:500 12px/1 var(--sans);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--tx);
+  transition:border-color .25s ease,background .25s ease,color .25s ease;
+}
+.btn-sm:hover{border-color:var(--ac);background:var(--ac);color:#140C08}
+
+.burger{
+  display:none;
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.03);
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:5px;
+  transition:border-color .25s ease;
+}
+.burger:hover{border-color:var(--ac)}
+.burger span{
+  display:block;
+  width:17px;
+  height:1.4px;
+  background:var(--tx);
+  transition:transform .3s var(--ease);
+}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(3.2px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){transform:translateY(-3.2px) rotate(-45deg)}
+
+.mobile-menu{
+  position:fixed;
+  inset:calc(var(--safe-top) + 75px) 0 0 0;
+  z-index:39;
+  background:var(--bg);
+  padding:28px clamp(18px,5vw,36px) calc(28px + var(--safe-bottom));
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-8px);
+  transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s;
+}
+.mobile-menu.open{opacity:1;visibility:visible;transform:none}
+.mobile-links{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.mobile-links a{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px 0;
+  font:400 26px/1.15 var(--serif);
+  border-bottom:1px solid var(--line);
+}
+.mobile-links a small{font:400 12px var(--sans);color:var(--mut);letter-spacing:.12em}
+.mobile-foot{display:flex;flex-direction:column;gap:12px;padding-top:24px}
+
+/* ===== Buttons ===== */
+.btn-primary,.btn-secondary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border-radius:999px;
+  padding:15px 34px;
+  font:500 13.5px/1 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  transition:background .28s ease,color .28s ease,border-color .28s ease,transform .28s var(--ease);
+  white-space:nowrap;
+}
+.btn-primary{background:var(--ac);color:#140C08;border:1px solid var(--ac)}
+.btn-primary:hover{background:var(--ac-hover);border-color:var(--ac-hover);transform:translateY(-2px)}
+.btn-secondary{border:1px solid rgba(255,255,255,.26);color:var(--tx);background:rgba(13,12,10,.32);backdrop-filter:blur(8px)}
+.btn-secondary:hover{border-color:var(--tx);background:rgba(255,255,255,.08);transform:translateY(-2px)}
+
+/* ===== Hero Section ===== */
+.stage{
+  position:relative;
+  min-height:min(90vh,820px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  isolation:isolate;
+}
+.stage-bg{position:absolute;inset:0;z-index:-2}
+.stage-bg img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 55%;
+  filter:brightness(.44) contrast(1.04);
+}
+.stage-overlay{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:radial-gradient(ellipse at center,rgba(13,12,10,.26) 0%,rgba(13,12,10,.76) 100%),
+             linear-gradient(to bottom,rgba(13,12,10,.38) 0%,rgba(13,12,10,.22) 50%,var(--bg) 100%);
+}
+.hero-content{
+  text-align:center;
+  max-width:780px;
+  padding:clamp(72px,9vw,110px) 22px clamp(64px,8vw,96px);
+}
+.eyebrow{
+  display:inline-block;
+  font:500 12px/1 var(--sans);
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:var(--ac);
+  margin-bottom:18px;
+}
+.hero-content h1{
+  font-size:clamp(42px,6.8vw,82px);
+  line-height:1.06;
+  margin-bottom:22px;
+  letter-spacing:-.01em;
+}
+.hero-content h1 em{font-style:italic;color:var(--ac)}
+.hero-content p{
+  font-size:clamp(16px,1.8vw,20px);
+  color:#D9CFC4;
+  margin:0 auto 36px;
+  max-width:520px;
+  font-weight:300;
+}
+.cta-group{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+
+/* ===== Sections Common ===== */
+section.s{padding:clamp(68px,8.5vw,120px) 0}
+.sec-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:20px 32px;
+  flex-wrap:wrap;
+  margin-bottom:clamp(30px,4vw,44px);
+}
+.sh{font-size:clamp(34px,4.8vw,54px);line-height:1.12;margin-top:10px}
+.sh em{font-style:italic;color:var(--ac)}
+.sec-note{font-size:14px;color:var(--mut);max-width:34ch}
+
+/* ===== Menu Section ===== */
+.tabs{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:34px;
+}
+.tabs button{
+  border:1px solid var(--line-strong);
+  border-radius:999px;
+  padding:10px 22px;
+  font:400 13.5px/1 var(--sans);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--mut);
+  background:rgba(255,255,255,.02);
+  transition:all .24s ease;
+}
+.tabs button:hover{border-color:var(--tx);color:var(--tx)}
+.tabs button.on{
+  background:var(--ac);
+  border-color:var(--ac);
+  color:#140C08;
+  font-weight:500;
+}
+.tabs button[data-cat="matcha"].on{
+  background:var(--ac-m);
+  border-color:var(--ac-m);
+  color:#10170F;
+}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(20px,2.6vw,32px);
+}
+.mi-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  transition:transform .4s var(--ease),border-color .3s ease;
+}
+.mi-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--line-strong);
+}
+.mi-image{
+  position:relative;
+  aspect-ratio:1/1;
+  overflow:hidden;
+  background:#1F1B18;
+}
+.mi-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .65s var(--ease);
+}
+.mi-card:hover .mi-image img{transform:scale(1.045)}
+.mi-badge{
+  position:absolute;
+  top:16px;
+  left:16px;
+  z-index:2;
+  background:rgba(13,12,10,.78);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  padding:6px 13px;
+  border-radius:999px;
+  font:500 11px/1 var(--sans);
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--ac);
+  border:1px solid rgba(255,255,255,.1);
+}
+.mi-card.matcha-highlight{
+  border-color:var(--matcha-border);
+  background:var(--matcha-bg);
+}
+.mi-card.matcha-highlight:hover{border-color:var(--ac-m)}
+.mi-card.matcha-highlight .mi-badge{
+  background:rgba(19,27,20,.86);
+  color:var(--ac-m);
+  border-color:var(--matcha-border);
+}
+.mi-content{
+  padding:24px 24px 22px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.mi-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:14px;
+  margin-bottom:10px;
+}
+.mi-header h3{font-size:23px;letter-spacing:-.01em}
+.mi-price{font:500 19px/1 var(--sans);color:var(--ac);white-space:nowrap}
+.matcha-highlight .mi-price{color:var(--ac-m)}
+.mi-desc{
+  color:var(--mut);
+  font-size:15px;
+  line-height:1.55;
+  margin-bottom:20px;
+  flex:1;
+}
+.mi-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-top:1px solid var(--line);
+  padding-top:16px;
+}
+.mi-volume{font-size:13px;color:var(--mut);letter-spacing:.05em}
+.btn-order-sm{
+  font:500 12px/1 var(--sans);
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--ac);
+  padding:6px 0;
+  border-bottom:1px solid transparent;
+  transition:color .25s ease,border-color .25s ease;
+}
+.btn-order-sm:hover{color:#fff;border-color:#fff}
+.matcha-highlight .btn-order-sm{color:var(--ac-m)}
+.matcha-highlight .btn-order-sm:hover{color:#fff;border-color:#fff}
+
+/* ===== About & Atmosphere Section ===== */
+.about-sec{
+  background:var(--bg-alt);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.ab{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:clamp(32px,5.5vw,76px);
+  align-items:center;
+}
+.ab-gallery{
+  display:grid;
+  gap:16px;
+}
+.ab-frame{
+  position:relative;
+  border-radius:22px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:var(--card);
+}
+.ab-frame.main{aspect-ratio:4/3}
+.ab-frame.sub{aspect-ratio:16/10}
+.ab-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s var(--ease);
+}
+.ab-frame:hover img{transform:scale(1.03)}
+.ab-cap{
+  position:absolute;
+  left:14px;
+  bottom:14px;
+  padding:6px 12px;
+  border-radius:999px;
+  background:rgba(13,12,10,.76);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  font:400 11.5px/1 var(--sans);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--tx);
+  border:1px solid rgba(255,255,255,.1);
+}
+
+.ab-copy p{
+  color:var(--mut);
+  font-size:17px;
+  line-height:1.7;
+  margin-bottom:26px;
+}
+.pk{display:grid;gap:14px}
+.pk-item{
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:20px 22px;
+  background:rgba(255,255,255,.02);
+  transition:border-color .25s ease,background .25s ease;
+}
+.pk-item:hover{border-color:var(--line-strong);background:rgba(255,255,255,.035)}
+.pk-item b{display:block;font:500 20px/1.2 var(--serif);margin-bottom:4px;color:var(--tx)}
+.pk-item span{color:var(--mut);font-size:15px}
+.demo-cap{margin-top:16px;font-size:12.5px;color:#827A72}
+
+/* ===== Booking Section ===== */
+.fm{
+  display:grid;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+  gap:clamp(28px,5vw,68px);
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:28px;
+  padding:clamp(28px,5vw,60px);
+  align-items:center;
+}
+.form-title h2{font-size:clamp(32px,4vw,46px);margin-top:10px}
+.form-title p{margin-top:16px;color:var(--mut);line-height:1.65;max-width:40ch}
+.fm form{display:grid;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{
+  font:500 11px/1 var(--sans);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--mut);
+}
+input,select{
+  width:100%;
+  padding:14px 16px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.14);
+  background:#0B0A08;
+  color:var(--tx);
+  color-scheme:dark;
+  transition:border-color .25s ease;
+}
+input:focus,select:focus{border-color:var(--ac);outline:none}
+input::placeholder{color:#776F66}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.er{min-height:22px;color:#FF8B73;font-size:14px}
+.fm-actions{display:flex;flex-wrap:wrap;gap:10px}
+.fm-actions .btn-primary,.fm-actions .btn-secondary{flex:1 1 180px;padding:15px 22px}
+.fm-note{font-size:12.5px;color:#857C73;line-height:1.5}
+
+/* ===== Footer ===== */
+footer{
+  border-top:1px solid var(--line);
+  padding:56px 0 36px;
+  color:var(--mut);
+  font-size:15px;
+}
+footer .grid{
+  display:grid;
+  grid-template-columns:1.35fr 1fr 1fr;
+  gap:36px;
+}
+footer b{
+  display:block;
+  color:var(--tx);
+  font:500 22px/1.2 var(--serif);
+  margin-bottom:10px;
+}
+.ft-links{display:flex;gap:16px;margin-top:12px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ac)}
+.ft-links a:hover{color:#fff}
+footer small{
+  display:block;
+  text-align:center;
+  margin-top:46px;
+  border-top:1px solid var(--line);
+  padding-top:22px;
+  font-size:13px;
+  color:#857C73;
+}
+
+/* ===== Toast ===== */
+#toast{
+  position:fixed;
+  left:50%;
+  bottom:calc(24px + var(--safe-bottom));
+  transform:translate(-50%,18px);
+  background:var(--tx);
+  color:#140C08;
+  padding:12px 22px;
+  border-radius:999px;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .3s ease,transform .3s var(--ease);
+  z-index:70;
+  font-size:14px;
+  font-weight:500;
+  text-align:center;
+  max-width:calc(100vw - 32px);
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Scroll Reveal ===== */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ===== Responsive ===== */
+@media (max-width:1040px){
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ab{grid-template-columns:1fr}
+  .fm{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .nav-desktop,.hd-cta{display:none}
+  .burger{display:inline-flex}
+  footer .grid{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:600px){
+  .hd{height:66px}
+  .mobile-menu{inset:calc(var(--safe-top) + 67px) 0 0 0}
+  .menu-grid{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .cta-group{flex-direction:column}
+  .cta-group .btn-primary,.cta-group .btn-secondary{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<script>try{parent.postMessage('demo-ready','*')}catch(e){}</script>
+
+<header class="site-header">
+  <div class="w hd">
+    <a class="logo" href="#top" aria-label="Мануфактура Кофе — на главную">
+      Мануфактура<small>кофе</small>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Основная навигация">
+      <a href="#top">Главная</a>
+      <a href="#menu">Меню</a>
+      <a href="#about">О кофейне</a>
+      <a href="#book">Бронь</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="hd-actions">
+      <a class="btn-sm hd-cta" href="#book">Забронировать</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-links" aria-label="Мобильная навигация">
+    <a href="#top">Главная <small>00</small></a>
+    <a href="#menu">Меню напитков <small>01</small></a>
+    <a href="#about">О кофейне <small>02</small></a>
+    <a href="#book">Бронирование <small>03</small></a>
+    <a href="#contacts">Контакты <small>04</small></a>
+  </nav>
+  <div class="mobile-foot">
+    <a class="btn-primary" href="#menu">Смотреть меню</a>
+    <a class="btn-secondary" href="#book">Забронировать столик</a>
+  </div>
+</div>
+
+<main id="top">
+  <!-- ===== HERO ===== -->
+  <section class="stage" aria-label="Первый экран">
+    <div class="stage-bg">
+      <img src="images/cafe-interior.webp" alt="Светлый интерьер спешелти-кофейни" width="1400" height="933">
+    </div>
+    <div class="stage-overlay"></div>
+    <div class="hero-content">
+      <span class="eyebrow">Specialty Coffee &amp; Matcha · Демо</span>
+      <h1>Медленный кофе,<br><em>холодная подача</em></h1>
+      <p>Небольшие партии зерна, церемониальная матча, чистый лёд и спокойный ритм утра без спешки.</p>
+      <div class="cta-group">
+        <a class="btn-primary" href="#menu">Перейти к меню</a>
+        <a class="btn-secondary" href="#book">Забронировать столик</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU (6 DRINKS) ===== -->
+  <section class="s" id="menu">
+    <div class="w">
+      <div class="sec-head rv">
+        <div>
+          <span class="eyebrow">Меню напитков</span>
+          <h2 class="sh">Выверенный <em>выбор</em></h2>
+        </div>
+        <p class="sec-note">Шесть ключевых позиций холодного кофе, эспрессо-бара и фирменной матчи. Цены указаны для демонстрации.</p>
+      </div>
+
+      <div class="tabs rv" id="tabs" role="tablist" aria-label="Категории меню"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT & ATMOSPHERE ===== -->
+  <section class="s about-sec" id="about">
+    <div class="w ab">
+      <div class="ab-gallery rv">
+        <div class="ab-frame main">
+          <img src="images/barista-matcha.webp" alt="Приготовление матча-латте на барной стойке" width="1200" height="900" loading="lazy">
+          <span class="ab-cap">Приготовление матча</span>
+        </div>
+        <div class="ab-frame sub">
+          <img src="images/cafe-interior.webp" alt="Интерьер кофейни с панорамными окнами и деревянной стойкой" width="1400" height="933" loading="lazy">
+          <span class="ab-cap">Пространство и атмосфера</span>
+        </div>
+      </div>
+
+      <div class="ab-copy rv">
+        <span class="eyebrow">О кофейне</span>
+        <h2 class="sh" style="margin-bottom:22px">Место для <em>медленных</em> утр</h2>
+        <p>Мы фокусируемся на понятной карте напитков: свежее зерно небольших обжарок, церемониальная матча, чистый прозрачный лёд и внимательная работа бариста за стойкой.</p>
+        <div class="pk">
+          <div class="pk-item">
+            <b>Холодный кофе и матча</b>
+            <span>Готовим на чистом льду и взбиваем матчу вручную перед подачей</span>
+          </div>
+          <div class="pk-item">
+            <b>Спокойно поработать</b>
+            <span>Быстрый Wi-Fi, естественный дневной свет и розетки у столов</span>
+          </div>
+          <div class="pk-item">
+            <b>Pet-friendly</b>
+            <span>Гости с собаками всегда желанны — предложим миску с водой</span>
+          </div>
+        </div>
+        <p class="demo-cap">* Фотографии и описание носят демонстрационный характер и не принадлежат конкретному действующему заведению.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING ===== -->
+  <section class="s" id="book">
+    <div class="w">
+      <div class="fm rv">
+        <div class="form-title">
+          <span class="eyebrow">Бронирование</span>
+          <h2>Забронируйте <em>столик</em></h2>
+          <p>Выберите дату, удобное время и число гостей. Текст заявки соберётся автоматически и откроется в выбранном мессенджере.</p>
+        </div>
+
+        <form id="fo" novalidate>
+          <div class="two">
+            <div class="field">
+              <label for="fName">Ваше имя</label>
+              <input id="fName" name="n" placeholder="Например, Анна" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="fContact">Телефон или Telegram</label>
+              <input id="fContact" name="p" placeholder="+7 (___) ___-__-__ или @username" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="fDate">Дата визита</label>
+              <input id="fDate" name="d" type="date">
+            </div>
+            <div class="field">
+              <label for="fTime">Время</label>
+              <select id="fTime" name="t"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fGuests">Количество гостей</label>
+            <select id="fGuests" name="g"></select>
+          </div>
+
+          <div class="er" id="er" role="alert"></div>
+
+          <div class="fm-actions">
+            <button class="btn-primary" type="submit">Перейти в WhatsApp</button>
+            <button class="btn-secondary" type="button" id="bookTgBtn">Написать в Telegram</button>
+          </div>
+          <p class="fm-note">Демо-режим: форма не бронирует столик автоматически, а открывает мессенджер с заполненным сообщением.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="w"><div><b>Мануфактура Кофе</b>Холодный кофе и матча в Москве</div><div><b>Контакты</b>Москва, ул. Примерная, 5<br>+7 (000) 000-00-00</div><div><b>Часы работы</b>Пн–Пт 8:00–22:00<br>Сб–Вс 9:00–23:00</div></div><div class="w"><small>© 2026 Мануфактура Кофе · Демонстрационный макет</small></div></footer>
-<div id="toast" role="status"></div>
+
+<footer id="contacts">
+  <div class="w grid">
+    <div>
+      <b>Мануфактура Кофе</b>
+      <p>Холодный кофе, церемониальная матча и спокойные утра. Демонстрационный сайт кофейни.</p>
+      <div class="ft-links">
+        <a id="ftTg" href="#" target="_blank" rel="noopener">Telegram</a>
+        <a id="ftWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <b>Контакты (демо)</b>
+      <p id="ftAddress">Москва, ул. Примерная, 5</p>
+      <p><a id="ftPhone" href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+    </div>
+    <div>
+      <b>Часы работы</b>
+      <p id="ftWeekdays">Пн–Пт: 8:00 – 22:00</p>
+      <p id="ftWeekend">Сб–Вс: 9:00 – 23:00</p>
+    </div>
+  </div>
+  <div class="w">
+    <small>© <span id="yr"></span> Мануфактура Кофе · Демонстрационный макет · Контакты и цены указаны для примера</small>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
 <script>
-const WA='https://wa.me/79164835363',$=s=>document.querySelector(s),fm=n=>n.toLocaleString('ru-RU')+' ₽';
-const MENU={"espresso": [{"name": "Двойной эспрессо / Доппио", "volume": "60 мл", "desc": "Эфиопия Иргачефф мытой обработки: ноты бергамота, жасмина и косточковых фруктов.", "price": 210}, {"name": "Капучино на фермерском молоке", "volume": "300 мл", "desc": "Сбалансированный эспрессо Бразилия Серрадо и шелковистая молочная пена.", "price": 290}, {"name": "Флэт Уайт", "volume": "200 мл", "desc": "Двойная порция ристретто и тонкий слой текстурированного молока.", "price": 310}, {"name": "Воронка V60 (Кения Каримикуй)", "volume": "250 мл", "desc": "Альтернативное заваривание: сочная кислотность красной смородины и грейпфрута.", "price": 340}], "signature": [{"name": "Раф Солёная Сливочная Карамель", "volume": "350 мл", "desc": "Взбитые сливки 11%, домашняя карамель с розовой гималайской солью и шот эспрессо.", "price": 380}, {"name": "Матча Тоник Юдзу-Мята", "volume": "350 мл", "desc": "Освежающий церемониальный чай матча из Удзи, крафтовый ботанический тоник и сок юдзу.", "price": 390}, {"name": "Латте Халва и Фисташка", "volume": "350 мл", "desc": "Натуральная паста из кунжутной халвы и дроблёная иранская фисташка.", "price": 370}, {"name": "Эспрессо-Тоник Дикая Вишня", "volume": "350 мл", "desc": "Холодный напиток на двойном эспрессо с вишнёвым кордиалом и веточкой розмарина.", "price": 360}], "breakfast": [{"name": "Бриошь с пашотом, форелью и голландезом", "volume": "280 г", "desc": "Поджаренная домашняя бриошь, слабосолёная форель, гуакамоле и два яйца пашот.", "price": 620}, {"name": "Сырники из рикотты с муссом из сметаны", "volume": "240 г", "desc": "Нежные сырники без муки с домашним вареньем из лесной черники и свежей голубикой.", "price": 450}], "bakery": [{"name": "Круассан на масле 82.5%", "volume": "95 г", "desc": "Хрустящая слоёная корочка и воздушный сливочный мякиш прямо из утренней печи.", "price": 230}, {"name": "Чизкейк Сан-Себастьян с тёплым шоколадом", "volume": "180 г", "desc": "Баскский карамелизированный чизкейк с кремовой сердцевиной и бельгийским ганашем.", "price": 420}]};
-// Свои картинки напитков (PNG с прозрачным фоном): впишите ссылки, например {latte:'img/latte.png'}. Пока стоят иллюстрации.
-const CUPIMG={};
-const DR=[{id:'latte',t:'Айс-латте<br>на двойном эспрессо',d:'Холодное молоко, лёд и двойной эспрессо. Мягкий вкус с карамельной ноткой.',p:330,w:'Латте Эспрессо',bg:'#150D0A',gl:'#5A3220',ac:'#E4B27A',f:'bean',L:[[330,520,'#F3E6D3','#D2BA98'],[150,330,'#8A5632','#3A1F12']],top:'foam'},
-{id:'cocoa',t:'Холодное какао<br>и тёмный шоколад',d:'70% какао, растворённое в холодном молоке, с кусочками шоколада и бархатной текстурой.',p:350,w:'Тёмное какао',bg:'#120C0B',gl:'#44261A',ac:'#D9A066',f:'choc',L:[[340,520,'#6E412C','#3A1D13'],[150,340,'#4B2A1D','#1E0E09']],top:'choc',drips:1},
-{id:'matcha',t:'Айс-матча<br>церемониальная',d:'Матча каменного помола, взбитая до яркой кремовой зелени и уложенная слоями на молоке.',p:390,w:'Церемониальная матча',bg:'#07130E',gl:'#1E5236',ac:'#A9D58B',f:'leaf',L:[[340,520,'#F0F2E6','#C6D1B4'],[150,340,'#86B25E','#3D6A34']],top:'matcha'},
-{id:'tea',t:'Чёрный чай<br>и сицилийский лимон',d:'Холодный чёрный чай со свежим лимоном и мятой. Чёткий, лёгкий, освежающий.',p:310,w:'Чёрный чай, лимон',bg:'#170C07',gl:'#6A3612',ac:'#F2B648',f:'lemon',L:[[150,520,'#DA6F20','#8C380B']],top:'lemon'}];
-const rng=s=>{let a=s;return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
-const CP='M42 150L258 150L236 520Q150 540 64 520Z';
-const leaf=(x,y,r,s,c)=>`<path transform="translate(${x} ${y}) rotate(${r}) scale(${s})" d="M0 0C14 -12 34 -12 46 0C34 12 14 12 0 0Z" fill="${c}"/><path transform="translate(${x} ${y}) rotate(${r}) scale(${s})" d="M2 0H42" stroke="#D5EBC0" stroke-opacity=".6" stroke-width="1.4"/>`;
-function toppings(d,id,R){const cream=d.top=='matcha'?['#FAFBF0','#DDE5C8']:['#FFF7E8','#E6CFAE'];let s=`<defs><linearGradient id="cr${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${cream[0]}"/><stop offset="1" stop-color="${cream[1]}"/></linearGradient></defs>`;
- if(d.top=='foam'){s+=`<ellipse cx="150" cy="152" rx="106" ry="17" fill="url(#cr${id})"/>`;for(let i=0;i<26;i++)s+=`<circle cx="${60+R()*180}" cy="${146+R()*12}" r="${1+R()*2}" fill="#6A3B22" opacity=".6"/>`}
- else if(d.top=='choc'||d.top=='matcha'){s+=`<path d="M50 154C46 100 100 66 150 62C200 66 254 100 250 154C220 166 80 166 50 154Z" fill="url(#cr${id})"/><path d="M68 138C110 116 190 116 232 138M84 112C120 94 180 94 216 112M110 90C135 78 165 78 190 90" stroke="#000" stroke-opacity=".08" stroke-width="3" fill="none"/>`;
-  if(d.top=='choc'){[[112,76,-20],[160,60,15],[196,92,-35]].forEach(([x,y,r])=>s+=`<rect x="${x}" y="${y}" width="40" height="26" rx="4" transform="rotate(${r} ${x+20} ${y+13})" fill="url(#gChoc)" stroke="#6B4030"/>`);for(let i=0;i<30;i++)s+=`<circle cx="${80+R()*140}" cy="${90+R()*60}" r="${1+R()*2.2}" fill="#4A2417"/>`}
-  else{for(let i=0;i<46;i++)s+=`<circle cx="${70+R()*160}" cy="${80+R()*76}" r="${1+R()*2.4}" fill="#6E9A4A" opacity=".85"/>`;s+=leaf(138,64,-30,1.1,'#4F8F3E')+leaf(146,62,-95,.9,'#69A64D')}}
- else{[[86,100,-14,56],[146,84,10,64],[196,110,-8,54]].forEach(([x,y,r,w])=>s+=`<rect x="${x}" y="${y}" width="${w}" height="${w}" rx="10" transform="rotate(${r} ${x+w/2} ${y+w/2})" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>`);
-  s+=`<g transform="translate(206 112)"><circle r="46" fill="#F6C233" stroke="#FFE38A" stroke-width="4"/><circle r="38" fill="#FFF0A0"/><path d="M0 0V-36M0 0L26 -26M0 0L36 0M0 0L26 26M0 0V36M0 0L-26 26M0 0L-36 0M0 0L-26 -26" stroke="#fff" stroke-opacity=".9" stroke-width="2.4"/></g>`+leaf(104,96,-120,.9,'#4F8F3E')+leaf(112,98,-40,.8,'#69A64D')+leaf(98,104,-170,.7,'#3F7E36')}
- return s}
-function cup(d,k){const R=rng(k*97+13),id='c'+k;let s=`<svg viewBox="0 0 300 560" aria-hidden="true"><defs><clipPath id="cp${id}"><path d="${CP}"/></clipPath>`;
- d.L.forEach((l,i)=>s+=`<linearGradient id="l${id}${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${l[2]}"/><stop offset="1" stop-color="${l[3]}"/></linearGradient>`);
- s+=`<linearGradient id="gl${id}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient></defs><g clip-path="url(#cp${id})">`;
- d.L.forEach((l,i)=>s+=`<rect x="30" y="${l[0]}" width="240" height="${l[1]-l[0]}" fill="url(#l${id}${i})"/>`);
- if(d.drips)for(let i=0;i<6;i++){const x=62+i*34+R()*10;s+=`<path d="M${x.toFixed(0)} 150V${(190+R()*130).toFixed(0)}" stroke="#25100A" stroke-width="${(8+R()*5).toFixed(0)}" stroke-linecap="round" opacity=".92"/>`}
- for(let i=0;i<9;i++){const w=44+R()*20,x=60+R()*130,y=165+R()*250;s+=`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${w.toFixed(0)}" rx="9" transform="rotate(${(R()*50-25).toFixed(0)} ${(x+w/2).toFixed(0)} ${(y+w/2).toFixed(0)})" fill="#fff" fill-opacity="${(.1+R()*.14).toFixed(2)}" stroke="#fff" stroke-opacity=".4" stroke-width="1.5"/>`}
- s+=`</g><path d="${CP}" fill="url(#gl${id})"/><path d="${CP}" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="2"/><ellipse cx="150" cy="150" rx="108" ry="14" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>`;
- return s+toppings(d,id,R)+'</svg>'}
-const SH={bean:'<svg viewBox="0 0 60 60"><ellipse cx="30" cy="30" rx="17" ry="25" transform="rotate(25 30 30)" fill="url(#gBean)"/><path d="M26 7C15 24 41 36 34 54" stroke="#1F0F08" stroke-width="3.5" fill="none"/></svg>',
-leaf:'<svg viewBox="0 0 60 60"><path d="M30 3C50 16 50 44 30 58C10 44 10 16 30 3Z" fill="url(#gLeaf)"/><path d="M30 8V54" stroke="#CFE8B5" stroke-opacity=".6" stroke-width="2"/></svg>',
-lemon:'<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#F6C233"/><circle cx="30" cy="30" r="22" fill="#FFF0A0"/><path d="M30 30V10M30 30L47 20M30 30L47 40M30 30V50M30 30L13 40M30 30L13 20" stroke="#fff" stroke-opacity=".85" stroke-width="2"/></svg>',
-choc:'<svg viewBox="0 0 60 60"><g transform="rotate(-18 30 30)"><rect x="8" y="14" width="44" height="32" rx="6" fill="url(#gChoc)"/><path d="M20 16L42 44M32 16L36 44" stroke="#1B0C07" stroke-width="2"/></g></svg>'};
-const FP=[[4,20,64,20,6.5,0],[16,62,42,-30,8,1.2],[30,8,36,40,7,.6],[50,70,50,10,9,2],[66,16,58,-20,7.5,.3],[78,56,40,35,6.8,1.6],[90,24,70,15,8.4,.9],[8,84,52,-10,7.2,2.2]];
-let cur=0,timer,idle;
-const on=(sel)=>document.querySelectorAll(sel);
-$('#bgs').innerHTML=DR.map((d,i)=>`<div class="bgl" data-i="${i}" style="background:radial-gradient(900px 620px at 42% 62%,${d.gl},transparent 70%),radial-gradient(500px 360px at 90% 10%,${d.gl}66,transparent 70%),${d.bg}"></div>`).join('');
-$('#bw').innerHTML=DR.map((d,i)=>`<span data-i="${i}">${d.w}</span>`).join('');
-$('#fl').innerHTML=DR.map((d,i)=>`<div class="fg" data-i="${i}">${FP.map(f=>`<div class="fi" style="left:${f[0]}%;top:${f[1]}%;width:${f[2]}px;height:${f[2]}px;--r:${f[3]}deg;animation-duration:${f[4]}s;animation-delay:-${f[5]}s">${SH[d.f]}</div>`).join('')}</div>`).join('');
-$('#cups').innerHTML=DR.map((d,i)=>`<div class="cupe" data-i="${i}">${CUPIMG[d.id]?`<img src="${CUPIMG[d.id]}" alt="">`:cup(d,i)}</div>`).join('');
-$('#lt').innerHTML=DR.map((d,i)=>`<div data-i="${i}"><h1>${d.t}</h1><p>${d.d}</p><a class="ord" target="_blank" rel="noopener" href="${WA}?text=${encodeURIComponent('Здравствуйте! Хочу заказать: '+d.t.replace('<br>',' ')+' — '+fm(d.p))}">Заказать <b>${fm(d.p)}</b></a></div>`).join('');
-$('#ths').innerHTML=DR.map((d,i)=>`<button class="th" data-i="${i}" aria-label="${d.t.replace('<br>',' ')}" aria-pressed="false">${cup(d,i+10)}</button>`).join('');
-function show(i){cur=i;$('#st').style.setProperty('--ac',DR[i].ac);on('#st [data-i]').forEach(e=>{const o=e.dataset.i==i;e.classList.toggle('on',o);if(e.classList.contains('th'))e.setAttribute('aria-pressed',o)})}
-function auto(){clearInterval(timer);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(()=>show((cur+1)%DR.length),6500)}
-$('#ths').addEventListener('click',e=>{const b=e.target.closest('.th');if(!b)return;show(+b.dataset.i);clearInterval(timer);clearTimeout(idle);idle=setTimeout(auto,20000)});
-show(0);auto();
-const TABS={espresso:'Эспрессо-бар',signature:'Авторские',breakfast:'Завтраки',bakery:'Выпечка'};let tab='espresso';
-function menu(){$('#tabs').innerHTML=Object.entries(TABS).map(([k,v])=>`<button data-t="${k}" class="${tab==k?'on':''}">${v}</button>`).join('');$('#menu-l').innerHTML=MENU[tab].map(m=>`<div class="mi"><div class="r"><h3>${m.name}</h3><i></i><span class="p">${fm(m.price)}</span></div><p>${m.desc}</p><small>${m.volume}</small></div>`).join('')}
-$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;menu()}});menu();
-$('select[name=t]').innerHTML=['09:00','10:00','12:00','14:00','16:00','18:00','19:00','20:00','21:00'].map(t=>`<option>${t}</option>`).join('');
-$('select[name=g]').innerHTML=[1,2,3,4,5,6,8].map(g=>`<option value="${g}">${g} ${g==1?'гость':g<5?'гостя':'гостей'}</option>`).join('');
-function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2600)}
-$('#fo').addEventListener('submit',e=>{e.preventDefault();const F=e.target,n=F.n.value.trim(),p=F.p.value.trim();if(!n||!p){$('#er').textContent='Укажите имя и телефон или Telegram.';return}$('#er').textContent='';open(WA+'?text='+encodeURIComponent(`Здравствуйте! Хочу забронировать столик в «Мануфактуре Кофе».\nИмя: ${n}\nКонтакт: ${p}\nДата: ${F.d.value||'уточню'}, время: ${F.t.value}\nГостей: ${F.g.value}`),'_blank');toast('Это демо: заявка откроется в WhatsApp')});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}),{threshold:.1});document.querySelectorAll('.sh,.mi,.pk div,.fm,.tabs').forEach(e=>{e.classList.add('rv');o.observe(e)})}
-</script><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute('href').slice(1),t=id&&document.getElementById(id);if(t)t.scrollIntoView({behavior:'smooth'});else scrollTo({top:0,behavior:'smooth'})},true)</script></body></html>
+/* =====================================================================
+   НАСТРОЙКИ КОФЕЙНИ — замените демонстрационные данные на реальные
+   ===================================================================== */
+const CONFIG = {
+  whatsapp: "https://wa.me/70000000000",   // замените на номер кофейни в формате 79991234567
+  telegram: "https://t.me/your_username",  // замените на Telegram кофейни
+  phoneDisplay: "+7 (000) 000-00-00",      // демонстрационный телефон
+  phoneHref: "tel:+70000000000",
+  address: "Москва, ул. Примерная, 5",     // демонстрационный адрес
+  hoursWeekdays: "Пн–Пт: 8:00 – 22:00",
+  hoursWeekend: "Сб–Вс: 9:00 – 23:00"
+};
+
+const $ = (s) => document.querySelector(s);
+const fm = (n) => n.toLocaleString("ru-RU") + " ₽";
+const waUrl = (text) => CONFIG.whatsapp + (text ? "?text=" + encodeURIComponent(text) : "");
+const tgUrl = (text) => CONFIG.telegram + (text ? "?text=" + encodeURIComponent(text) : "");
+
+/* ----- Применение контактов из CONFIG ----- */
+$("#ftAddress").textContent = CONFIG.address;
+$("#ftPhone").textContent = CONFIG.phoneDisplay;
+$("#ftPhone").href = CONFIG.phoneHref;
+$("#ftWeekdays").textContent = CONFIG.hoursWeekdays;
+$("#ftWeekend").textContent = CONFIG.hoursWeekend;
+$("#ftTg").href = tgUrl("Здравствуйте! Есть вопрос по кофейне «Мануфактура Кофе».");
+$("#ftWa").href = waUrl("Здравствуйте! Есть вопрос по кофейне «Мануфактура Кофе».");
+$("#yr").textContent = new Date().getFullYear();
+
+/* ----- Меню из 6 напитков ----- */
+const MENU_ITEMS = [
+  {
+    id: "iced-matcha-latte",
+    name: "Iced Matcha Latte",
+    category: "matcha",
+    badge: "Signature Matcha",
+    desc: "Матча, молоко и лёд. Церемониальный чай каменного помола, взбитый до бархатной пены.",
+    volume: "350 мл",
+    price: 390,
+    image: "images/iced-matcha-latte.webp",
+    highlight: true
+  },
+  {
+    id: "strawberry-matcha",
+    name: "Strawberry Matcha",
+    category: "matcha",
+    badge: "Signature Matcha",
+    desc: "Матча, молоко и клубничное пюре. Три контрастных слоя с мягкой ягодной сладостью.",
+    volume: "350 мл",
+    price: 410,
+    image: "images/strawberry-matcha.webp",
+    highlight: true
+  },
+  {
+    id: "espresso-tonic",
+    name: "Espresso Tonic",
+    category: "cold",
+    badge: "Cold Coffee",
+    desc: "Эспрессо, тоник, лёд и цитрус. Освежающий баланс горчинки, пузырьков и спелого апельсина.",
+    volume: "350 мл",
+    price: 360,
+    image: "images/espresso-tonic.webp",
+    highlight: false
+  },
+  {
+    id: "cold-brew",
+    name: "Cold Brew",
+    category: "cold",
+    badge: "Cold Coffee",
+    desc: "Кофе холодного заваривания со льдом. Мягкая длительная экстракция и чистый шоколадный профиль.",
+    volume: "250 мл",
+    price: 330,
+    image: "images/cold-brew.webp",
+    highlight: false
+  },
+  {
+    id: "iced-vanilla-latte",
+    name: "Iced Vanilla Latte",
+    category: "espresso",
+    badge: "Espresso Bar",
+    desc: "Эспрессо, молоко, ваниль и лёд. Нежный сливочно-кофейный вкус с тёплым ароматом ванили.",
+    volume: "350 мл",
+    price: 350,
+    image: "images/iced-vanilla-latte.webp",
+    highlight: false
+  },
+  {
+    id: "flat-white",
+    name: "Flat White",
+    category: "espresso",
+    badge: "Espresso Bar",
+    desc: "Эспрессо и молоко с бархатистой текстурой. Плотный насыщенный вкус в керамической чашке.",
+    volume: "200 мл",
+    price: 310,
+    image: "images/flat-white.webp",
+    highlight: false
+  }
+];
+
+const CATEGORIES = [
+  ["all", "Все напитки"],
+  ["matcha", "Signature Matcha"],
+  ["cold", "Холодный кофе"],
+  ["espresso", "Эспрессо-бар"]
+];
+
+let activeCat = "all";
+
+function renderMenu() {
+  $("#tabs").innerHTML = CATEGORIES.map(([key, label]) =>
+    `<button type="button" role="tab" aria-selected="${activeCat === key}" data-cat="${key}" class="${activeCat === key ? "on" : ""}">${label}</button>`
+  ).join("");
+
+  const list = activeCat === "all"
+    ? MENU_ITEMS
+    : MENU_ITEMS.filter((item) => item.category === activeCat);
+
+  $("#menuGrid").innerHTML = list.map((item) => {
+    const orderMsg = `Здравствуйте! Хочу уточнить заказ напитка ${item.name} (${item.volume}, ${fm(item.price)}) в «Мануфактуре Кофе».`;
+    return `
+      <article class="mi-card ${item.highlight ? "matcha-highlight" : ""}">
+        <div class="mi-image">
+          <span class="mi-badge">${item.badge}</span>
+          <img src="${item.image}" alt="${item.name}" width="800" height="800" loading="lazy">
+        </div>
+        <div class="mi-content">
+          <div class="mi-header">
+            <h3>${item.name}</h3>
+            <span class="mi-price">${fm(item.price)}</span>
+          </div>
+          <p class="mi-desc">${item.desc}</p>
+          <div class="mi-footer">
+            <span class="mi-volume">${item.volume}</span>
+            <a class="btn-order-sm" href="${waUrl(orderMsg)}" target="_blank" rel="noopener">Заказать →</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+$("#tabs").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-cat]");
+  if (!btn) return;
+  activeCat = btn.dataset.cat;
+  renderMenu();
+});
+renderMenu();
+
+/* ----- Инициализация формы бронирования ----- */
+const todayStr = new Date().toISOString().split("T")[0];
+const dateInput = $("#fDate");
+dateInput.min = todayStr;
+dateInput.value = todayStr;
+
+$("#fTime").innerHTML = ["09:00","10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00","19:00","20:00","21:00"]
+  .map((t) => `<option value="${t}"${t === "11:00" ? " selected" : ""}>${t}</option>`).join("");
+
+$("#fGuests").innerHTML = [1, 2, 3, 4, 5, 6, 8]
+  .map((g) => `<option value="${g}"${g === 2 ? " selected" : ""}>${g} ${g === 1 ? "гость" : g < 5 ? "гостя" : "гостей"}</option>`).join("");
+
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => t.classList.remove("on"), 3000);
+}
+
+function submitBooking(channel) {
+  const name = $("#fName").value.trim();
+  const contact = $("#fContact").value.trim();
+  const date = $("#fDate").value;
+  const time = $("#fTime").value;
+  const guests = $("#fGuests").value;
+  const errEl = $("#er");
+
+  if (!name || name.length < 2) {
+    errEl.textContent = "Укажите ваше имя (минимум 2 символа).";
+    $("#fName").focus();
+    return;
+  }
+  if (!contact || contact.length < 4) {
+    errEl.textContent = "Укажите телефон или Telegram для связи.";
+    $("#fContact").focus();
+    return;
+  }
+  if (date && date < todayStr) {
+    errEl.textContent = "Выберите сегодняшнюю или будущую дату.";
+    $("#fDate").focus();
+    return;
+  }
+  errEl.textContent = "";
+
+  const msg = [
+    "Здравствуйте! Хочу забронировать столик в «Мануфактуре Кофе».",
+    `Имя: ${name}`,
+    `Контакт: ${contact}`,
+    `Дата: ${date || "уточню"}, время: ${time}`,
+    `Гостей: ${guests}`
+  ].join("\n");
+
+  const url = channel === "telegram" ? tgUrl(msg) : waUrl(msg);
+  window.open(url, "_blank", "noopener");
+  toast("Демо-режим: откроется " + (channel === "telegram" ? "Telegram" : "WhatsApp") + " с текстом заявки");
+}
+
+$("#fo").addEventListener("submit", (e) => {
+  e.preventDefault();
+  submitBooking("whatsapp");
+});
+$("#bookTgBtn").addEventListener("click", () => submitBooking("telegram"));
+
+/* ----- Мобильное меню ----- */
+const burger = $("#burger");
+const mobileMenu = $("#mobileMenu");
+
+function setMenu(open) {
+  burger.setAttribute("aria-expanded", String(open));
+  burger.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+  mobileMenu.classList.toggle("open", open);
+  mobileMenu.setAttribute("aria-hidden", String(!open));
+  document.body.classList.toggle("lock", open);
+}
+
+burger.addEventListener("click", () => {
+  setMenu(burger.getAttribute("aria-expanded") !== "true");
+});
+mobileMenu.querySelectorAll("a").forEach((a) => {
+  a.addEventListener("click", () => setMenu(false));
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && mobileMenu.classList.contains("open")) {
+    setMenu(false);
+    burger.focus();
+  }
+});
+
+/* ----- Плавное появление блоков при прокрутке ----- */
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08 }
+  );
+  document.querySelectorAll(".rv").forEach((el) => io.observe(el));
+}
+</script>
+</body>
+</html>
